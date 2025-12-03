@@ -1,0 +1,76 @@
+/* HAMBURGER BUTTON */
+.menu-btn {
+    font-size: 28px;
+    cursor: pointer;
+    color: white;
+    padding: 10px 15px;
+    position: fixed;
+    top: 15px;
+    right: 20px;
+    background: black;
+    z-index: 2000;
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 280px;
+    height: 100vh;
+    background: #4a4a4a;
+    position: fixed;
+    right: -280px;
+    top: 0;
+    transition: 0.3s ease;
+    padding: 20px;
+    z-index: 3000;
+    color: rgb(255, 251, 0);
+}
+
+/* WHEN OPEN */
+.sidebar.active {
+    right: 0;
+}
+
+.sidebar-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.close-btn {
+    font-size: 24px;
+    cursor: pointer;
+    margin-right: 10px;
+}
+
+/* HEADERS */
+.sidebar-section h4 {
+    margin-bottom: 8px;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 5px;
+}
+
+/* LINKS */
+.sidebar-section a {
+    display: block;
+    padding: 10px 5px;
+    color: white;
+    text-decoration: none;
+    border-bottom: 1px solid #5a5a5a;
+}
+
+.sidebar-section a:hover {
+    background: #5c5c5c;
+}
+
+/* OVERLAY */
+.overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.5);
+    display: none;
+    z-index: 2500;
+}
+
+.overlay.active {
+    display: block;
+}

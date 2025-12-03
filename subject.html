@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Subjects | BokBok</title>
+
+    <!-- Sidebar CSS -->
+    <link rel="stylesheet" href="sidebar.css">
+
+    <style>
+        body {
+            margin: 0;
+            background: #3a3a3a;
+            font-family: Arial, sans-serif;
+            color: white;
+        }
+
+        .container {
+            width: 65%;
+            margin: 60px auto;
+            background: #4a4a4a;
+            padding: 40px;
+        }
+
+        h2 {
+            font-size: 28px;
+            color: #ffd54f;
+            margin-bottom: 20px;
+        }
+
+        .subject-search {
+            width: 100%;
+            display: flex;
+            align-items: center;
+            background: #fff;
+            border-radius: 25px;
+            padding: 10px 20px;
+            margin-bottom: 35px;
+        }
+
+        .subject-search input {
+            border: none;
+            outline: none;
+            flex: 1;
+            font-size: 16px;
+        }
+
+        p, li {
+            font-size: 15px;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Hamburger Button -->
+    <div id="menu-btn" class="menu-btn">&#9776;</div>
+
+    <!-- Sidebar -->
+    <div id="sidebar" class="sidebar">
+        <div class="sidebar-header">
+            <span id="close-btn" class="close-btn">&#8592;</span>
+            <h3>My BokBok Library</h3>
+        </div>
+
+        <div class="sidebar-section">
+            <h4>Browse</h4>
+            <a href="subject.html">Subjects</a>
+            <a href="trending.html">Trending</a>
+            <a href="#">Collections</a>
+        </div>
+
+        <div class="sidebar-section">
+            <h4>Resources</h4>
+            <a href="#">Help & Support</a>
+            <a href="#">History</a>
+            <a href="#">Contact Us</a>
+        </div>
+    </div>
+
+    <div id="overlay" class="overlay"></div>
+
+    <!-- PAGE CONTENT -->
+    <div class="container">
+        <h2>Subjects</h2>
+
+        <div class="subject-search">
+            <input type="text" placeholder="Search subject heading...">
+        </div>
+
+        <p><strong>What’s a subject heading?</strong></p>
+        <ul>
+            <li>BokBok Anime Library Subject Headings (BALSH) comprise a thesaurus of subject headings for cataloging anime titles, films, and media.</li>
+
+            <li>Subject headings help users find themed titles — like \"School Life—Romance\" or \"Isekai—Otherworld Journeys\".</li>
+
+            <li>BALSH is updated by curators and contributors, with collections like “Award Winners,” “Banned & Challenged,” and “Underrated Gems.”</li>
+        </ul>
+    </div>
+
+    <script src="sidebar.js"></script>
+</body>
+</html>

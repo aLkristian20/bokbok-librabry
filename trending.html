@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trending</title>
+
+    <!-- LINK YOUR SIDEBAR CSS -->
+    <link rel="stylesheet" href="sidebar.css">
+
+    <!-- TRENDING PAGE CSS -->
+    <link rel="stylesheet" href="trending.css">
+</head>
+<body>
+
+    <!-- MENU BUTTON (same as subjects page) -->
+    <div id="menu-btn" class="menu-btn">&#9776;</div>
+
+    <!-- SIDEBAR -->
+    <div id="sidebar" class="sidebar">
+        <div class="sidebar-header">
+            <span id="close-btn" class="close-btn">&#8592;</span>
+            <h3>My BokBok Library</h3>
+        </div>
+
+        <div class="sidebar-section">
+            <h4>Browse</h4>
+            <a href="subject.html">Subjects</a>
+            <a href="trending.html">Trending</a>
+            <a href="#">Collections</a>
+        </div>
+
+        <div class="sidebar-section">
+            <h4>Resources</h4>
+            <a href="#">Help & Support</a>
+            <a href="#">History</a>
+            <a href="#">Contact Us</a>
+        </div>
+    </div>
+
+    <!-- OVERLAY -->
+    <div id="overlay" class="overlay"></div>
+
+    <!-- MAIN CONTENT -->
+    <div class="trending-container">
+        <h2>Trending Books: Now</h2>
+        <p class="subtext">See what readers from the community are adding to their bookshelves</p>
+
+        <!-- BOOK 1 -->
+        <div class="book-box">
+            <img src="onepiece.jpg" alt="One Piece">
+            <div class="info">
+                <h3>One Piece</h3>
+                <p>
+                    Barely surviving in a barrel after passing through a terrible whirlpool at sea, Monkey D. Luffy ends up aboard a ship under attack...
+                </p>
+                <p><strong>Written by:</strong> Eiichiro Oda</p>
+            </div>
+        </div>
+
+        <!-- BOOK 2 -->
+        <div class="book-box">
+            <img src="demonslayer.jpg" alt="Demon Slayer">
+            <div class="info">
+                <h3>Demon Slayer: Kimetsu no Yaiba</h3>
+                <p>
+                    Tanjiro Kamado is a kind-hearted boy living in the mountains. After his family is slaughtered by demons...
+                </p>
+                <p><strong>Written by:</strong> Koyoharu Gotouge</p>
+            </div>
+        </div>
+
+        <!-- BOOK 3 -->
+        <div class="book-box">
+            <img src="sakamoto.jpg" alt="Sakamoto Days">
+            <div class="info">
+                <h3>Sakamoto Days</h3>
+                <p>
+                    Taro Sakamoto used to be a legendary hitman. Now he lives peacefully running a convenience store...
+                </p>
+                <p><strong>Written by:</strong> Yuto Suzuki</p>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- SIDEBAR JS -->
+    <script src="sidebar.js"></script>
+
+</body>
+</html>

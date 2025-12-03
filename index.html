@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sidebar Test</title>
+
+    <!-- Link Sidebar CSS -->
+    <link rel="stylesheet" href="sidebar.css">
+</head>
+<body>
+
+    <!-- Hamburger Button -->
+    <div id="menu-btn" class="menu-btn">&#9776;</div>
+
+    <!-- Sidebar -->
+    <div id="sidebar" class="sidebar">
+        <div class="sidebar-header">
+            <span id="close-btn" class="close-btn">&#8592;</span>
+            <h3>My BokBok Library</h3>
+        </div>
+
+        <div class="sidebar-section">
+            <h4>Browse</h4>
+            <a href="subject.html">Subjects</a>
+            <a href="trending.html">Trending</a>
+            <a href="#">Collections</a>
+        </div>
+
+        <div class="sidebar-section">
+            <h4>Resources</h4>
+            <a href="#">Help & Support</a>
+            <a href="#">History</a>
+            <a href="#">Contact Us</a>
+        </div>
+    </div>
+
+    <!-- Overlay (Dark Background) -->
+    <div id="overlay" class="overlay"></div>
+
+    <!-- Link JS -->
+    <script src="sidebar.js"></script>
+</body>
+</html>

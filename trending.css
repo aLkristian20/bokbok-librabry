@@ -1,0 +1,51 @@
+body {
+    background: #2e2e2e;
+    font-family: Arial, sans-serif;
+    color: white;
+}
+
+/* PAGE CONTAINER */
+.trending-container {
+    width: 80%;
+    margin: 50px auto;
+    background: #3a3a3a;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.trending-container h2 {
+    color: #ffd700;
+    font-size: 28px;
+    margin-bottom: 5px;
+}
+
+.sub {
+    font-size: 12px;
+    color: #ccc;
+    margin-bottom: 25px;
+}
+
+/* BOOK BOXES */
+.book-box {
+    background: #4a4a4a;
+    border: 1px solid #666;
+    padding: 20px;
+    border-radius: 8px;
+    display: flex;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.book-box img {
+    width: 140px;
+    height: auto;
+    border-radius: 5px;
+}
+
+.info h3 {
+    margin: 0 0 10px 0;
+}
+
+.info p {
+    margin: 5px 0;
+}
